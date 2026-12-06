@@ -1,4 +1,4 @@
-AI Skill Demand and the Wage Premium
+# AI Skill Demand and the Wage Premium
 
 Replication code for:
 
